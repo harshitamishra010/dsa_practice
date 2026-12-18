@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/harshitamishra010/dsa_practice/tree/master/0560-subarray-sum-equals-k) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/harshitamishra010/dsa_practice/tree/master/1588-sum-of-all-odd-length-subarrays) |
 ## Math
 |  |
@@ -20,5 +21,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/harshitamishra010/dsa_practice/tree/master/0560-subarray-sum-equals-k) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/harshitamishra010/dsa_practice/tree/master/1588-sum-of-all-odd-length-subarrays) |
+## Hash Table
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/harshitamishra010/dsa_practice/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->

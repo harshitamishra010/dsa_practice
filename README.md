@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/harshitamishra010/dsa_practice/tree/master/0560-subarray-sum-equals-k) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/harshitamishra010/dsa_practice/tree/master/1588-sum-of-all-odd-length-subarrays) |
+| [2104-sum-of-subarray-ranges](https://github.com/harshitamishra010/dsa_practice/tree/master/2104-sum-of-subarray-ranges) |
 ## Math
 |  |
 | ------- |
@@ -40,4 +41,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/harshitamishra010/dsa_practice/tree/master/0141-linked-list-cycle) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/harshitamishra010/dsa_practice/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/harshitamishra010/dsa_practice/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->

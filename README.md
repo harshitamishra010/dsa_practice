@@ -18,12 +18,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/harshitamishra010/dsa_practice/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/harshitamishra010/dsa_practice/tree/master/0560-subarray-sum-equals-k) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/harshitamishra010/dsa_practice/tree/master/1588-sum-of-all-odd-length-subarrays) |
 | [2104-sum-of-subarray-ranges](https://github.com/harshitamishra010/dsa_practice/tree/master/2104-sum-of-subarray-ranges) |
 ## Math
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/harshitamishra010/dsa_practice/tree/master/0268-missing-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/harshitamishra010/dsa_practice/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/harshitamishra010/dsa_practice/tree/master/1588-sum-of-all-odd-length-subarrays) |
 ## Prefix Sum
@@ -35,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/harshitamishra010/dsa_practice/tree/master/0141-linked-list-cycle) |
+| [0268-missing-number](https://github.com/harshitamishra010/dsa_practice/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/harshitamishra010/dsa_practice/tree/master/0560-subarray-sum-equals-k) |
 ## Two Pointers
 |  |
@@ -53,4 +56,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/harshitamishra010/dsa_practice/tree/master/2104-sum-of-subarray-ranges) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/harshitamishra010/dsa_practice/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/harshitamishra010/dsa_practice/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/harshitamishra010/dsa_practice/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
